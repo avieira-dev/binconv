@@ -14,17 +14,9 @@
 
 ---
 
-## Overview
-
-**binconv** is a lightweight CLI utility designed to convert numbers between different numeral systems, currently supporting decimal and binary conversions.
-
-> [!IMPORTANT]  
-> **binconv v1.0.0** is now stable.
-
----
-
 ## Table of Contents
 
+- [Overview](#overview)
 - [Showcase](#showcase)
 - [Roadmap](#roadmap)
 - [Build and Execute](#build-and-execute)
@@ -32,6 +24,15 @@
 - [Philosophy](#philosophy)
 - [Author](#author)
 - [License](#license)
+
+---
+
+## Overview
+
+**binconv** is a lightweight CLI utility designed to convert numbers between different numeral systems, currently supporting decimal and binary conversions.
+
+> [!IMPORTANT]
+> **binconv v1.0.0** is now stable.
 
 ---
 
